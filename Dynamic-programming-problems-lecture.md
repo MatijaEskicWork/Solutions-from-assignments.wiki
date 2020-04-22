@@ -50,3 +50,4 @@
 * 3-Partition Problem
 * Calculate size of the largest plus of 1’s in binary matrix
 * Check if given string is interleaving of two other given strings
+* ININT - Spoj problem
