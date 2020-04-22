@@ -51,3 +51,5 @@
 * Calculate size of the largest plus of 1’s in binary matrix
 * Check if given string is interleaving of two other given strings
 * [Link](https://www.quora.com/What-are-some-good-problems-that-uses-Dynamic-Programming-on-Topcoder-Codeforces-Codechef-and-SPOJ#) to a Quora post, where people posted a lot of DP problems
+* ### TO DO
+    * INUMBER - Spoj problem, digit dp + bfs + backtrack
