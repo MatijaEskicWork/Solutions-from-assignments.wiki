@@ -53,3 +53,4 @@
 * [Link](https://www.quora.com/What-are-some-good-problems-that-uses-Dynamic-Programming-on-Topcoder-Codeforces-Codechef-and-SPOJ#) to a Quora post, where people posted a lot of DP problems
 * ### TO DO
     * INUMBER - Spoj problem, digit dp + bfs + backtrack
+    * LEXBRAC - Spoj problem, digit dp + big numbers
