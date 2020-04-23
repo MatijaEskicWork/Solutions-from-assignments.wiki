@@ -1,6 +1,6 @@
 ### THESE ARE FOR NOW 
 
-* Longest Common Subsequence | Introduction & LCS Length
+* Longest Common Subsequence | Introduction & LCS Length 
 * Longest Common Subsequence | Finding all LCS
 * Longest Common Substring problem
 * Longest Palindromic Subsequence using Dynamic Programming
@@ -55,3 +55,4 @@
     * INUMBER - Spoj problem, digit dp + bfs + backtrack
     * LEXBRAC - Spoj problem, digit dp + big numbers
     * LSORT - Spoj problem, can be recursively solved or iteratively, but some tricky computations I am not able to think at the moment and that is because i wanted just to code, practice some simpler problems, to stay in touch
+    * MINUS - Spoj problem, not so hard, it is basically some kind of knapsack, but you need to get there first(some ad hoc)
